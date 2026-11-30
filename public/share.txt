@@ -1,7 +1,7 @@
-📰 Daily Digest — Sunday, November 29, 2026
+📰 Daily Digest — Monday, November 30, 2026
 https://ws-daily-digest.netlify.app
 
 Today's 3 biggest:
-1. Russia Launches 162-Drone Barrage as Nizhyn Death Toll Climbs to Seven — A massive overnight drone assault on Ukraine deepens the humanitarian toll and signals escalating strikes ahead of winter.
-2. NATO Scrambles Jets After Fresh Drone Incursion Into Latvia — Another drone breach over NATO airspace raises alarm about Russian probing of alliance defenses along the Baltic frontier.
-3. Hackers breached the Air Force's flagship Cloud One platform — A major cybersecurity breach of a key US military cloud system exposes vulnerabilities in critical defense infrastructure.
+1. OpenAI and Anthropic Both Call for Caps on Superintelligence Within Hours of Each Other — Two leading AI labs simultaneously urge limits on superintelligent systems, signaling growing industry alarm over uncontrolled AI development.
+2. Satellite Imagery Shows PLA Testing Floating Bridges for a Taiwan Landing Scenario — New imagery suggesting China is rehearsing amphibious invasion logistics raises fresh alarm over Taiwan Strait tensions.
+3. Spain's Right-Wing Bloc Ousts Sánchez, Bringing Far-Right Vox Into Government for First Time Since Franco — A historic political shift sees Spain's far-right join government for the first time since the Franco era, reshaping European politics.
