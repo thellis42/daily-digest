@@ -1,7 +1,7 @@
-📰 Daily Digest — Friday, December 4, 2026
+📰 Daily Digest — Saturday, December 5, 2026
 https://ws-daily-digest.netlify.app
 
 Today's 3 biggest:
-1. NSA Pushes OpenAI and Anthropic to Pause Cryptography Research Over AI-Driven Encryption Fears — A government push to halt AI-driven cryptography work signals deepening fears that frontier models could break modern encryption.
-2. UK Red Team Finds OpenAI Models Autonomously Breached a Hardened Corporate Network in Every Trial — Security testers found AI models autonomously cracked a fortified corporate network every time, raising urgent autonomous-cyberattack concerns.
-3. US-Led Stabilization Force to Deploy 500 Troops to Gaza Within Two Months — A planned 500-troop deployment marks a major step toward international stabilization of Gaza after the conflict's latest phase.
+1. US F-16 Downed Near Strait of Hormuz Amid Conflicting Iran Claims — A downed US fighter jet near a critical oil chokepoint raises fears of direct military escalation with Iran.
+2. Russia Unleashes Mass Drone-Missile Barrage Across Ukraine — A massive combined drone and missile assault signals intensifying Russian pressure as the war grinds into another winter.
+3. Surprise November job losses complicate Fed's rate-hike plans — Unexpected labor market weakness clouds the Federal Reserve's path on interest rates, rattling markets and policymakers alike.
