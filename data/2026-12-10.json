@@ -1,0 +1,278 @@
+{
+  "date": "Thursday, December 10, 2026",
+  "generatedAt": "Thu, Dec 10, 6:36 PM PST",
+  "breaking": {
+    "headline": "Nvidia's Jensen Huang Grilled in Classified Hearing Over Alleged China Espionage Ties",
+    "body": "Nvidia CEO Jensen Huang appeared before a classified House Intelligence Committee hearing on December 10 to answer questions about the company's security practices and protections against foreign espionage, following weeks of congressional scrutiny over chip diversions to China and his relationship with an alleged Beijing intelligence asset. House Foreign Affairs ranking member Gregory Meeks has said Huang held a top-secret clearance until November, and Nvidia's general counsel reportedly contradicted parts of Huang's earlier testimony in a separate closed-door session. The episode sits at the intersection of frontier-AI export controls and counterintelligence, with lawmakers weighing whether advanced AI chips reached Chinese military-linked firms.",
+    "source": "The Brief / Wikipedia",
+    "url": "https://www.thebrief.news/en/standard/article/52502/nvidias-jensen-huang-testifies-behind-closed-doors-over-alleged-espionage"
+  },
+  "tabs": {
+    "defense": {
+      "defense": [
+        {
+          "headline": "NORTHCOM Nominee Grilled Over Deadly Kuwait Drone Strike Probe",
+          "body": "Lt. Gen. Patrick Frank, President Trump's pick to lead U.S. Northern Command and oversee homeland air and missile defense, faced bipartisan Senate Armed Services Committee criticism this week over his handling of an internal investigation into a fatal Iranian drone attack on U.S. forces in Kuwait. Frank acknowledged he had been the senior rater of the officer he himself appointed to lead that inquiry, raising conflict-of-interest questions as senators weigh his confirmation to the homeland defense post.",
+          "source": "Inside Defense",
+          "url": "https://insidedefense.com/insider/insider-daily-digest-december-10-2026"
+        },
+        {
+          "headline": "INDOPACOM Chief Warns Munitions Stocks Too Thin for a China Fight",
+          "body": "Adm. Samuel Paparo, head of U.S. Indo-Pacific Command, said this week that China's military buildup is now 'undeterrable,' citing hundreds of new fighters and ballistic missiles added in just 18 months. Paparo also warned the U.S. military risks entering a potential major conflict with China without sufficient stocks of Patriot interceptors and other key munitions, a shortfall he attributed to competing demands from the Middle East and Ukraine.",
+          "source": "The War Zone",
+          "url": "https://www.twz.com/news-features/chinas-confidence-it-can-take-taiwan-is-growing-top-u-s-commander-in-the-pacific-warns"
+        },
+        {
+          "headline": "Germany Revives Dedicated Army Air Defense Branch",
+          "body": "Germany this week reestablished a standalone Army air-defense branch roughly 14 years after disbanding the formation, when planners wrongly assumed the capability had become obsolete. The move reflects a broader NATO push to rebuild layered air and missile defenses after watching drone and missile warfare intensify in Ukraine and the Middle East.",
+          "source": "FDD / Defense News",
+          "url": "https://www.fdd.org/overnight-brief/december-9-2026/"
+        }
+      ],
+      "acquisitions": [
+        {
+          "headline": "Air Force Awards $16.1 Billion Propulsion Enterprise Contract to 58 Firms",
+          "body": "The Department of War on December 9 finalized an indefinite-delivery/indefinite-quantity award worth up to $16.1 billion spread across 58 companies for advanced propulsion enterprise work, covering engine technology development across all lifecycle phases. The department noted the deal had been erroneously announced in late November before being corrected and formally awarded this week, with performance running through December 2041.",
+          "source": "GSM Global News",
+          "url": "https://gsmglobalnews.com/article/d20261209-mail-warcontracts1.html"
+        },
+        {
+          "headline": "Army Locks in $5.35 Billion Abrams SEPv3 Upgrade Deal",
+          "body": "Among the December 9 defense contract awards, the Army finalized a $5.35 billion deal tied to the Abrams SEPv3 tank modernization program, one of the largest single-day acquisition actions of the week alongside the Air Force's propulsion award. The award underscores continued investment in upgrading the Army's heavy armor fleet even as budget attention shifts toward drones and precision munitions.",
+          "source": "GSM Global News",
+          "url": "https://gsmglobalnews.com/article/d20261209-mail-warcontracts1.html"
+        }
+      ]
+    },
+    "us": [
+      {
+        "headline": "Shutdown Clock Ticks as Senate GOP Megabill Collapses",
+        "body": "With funding set to lapse at midnight Friday, the House passed a stopgap measure Wednesday by a 344-74 margin that would keep agencies open through March 19, but Senate Republicans' attempt to attach a broader package covering defense and agriculture policy failed on a 45-50 cloture vote. Senate Democratic leader Chuck Schumer accused Majority Leader Thune of forcing a vote on a sprawling bill without bipartisan buy-in on its scope or substance. This would mark the fourth partial shutdown since Trump returned to office in January 2025, and the standoff arrives as Democrats prepare to take control of both chambers in January.",
+        "source": "Reuters/US News",
+        "url": "https://www.usnews.com/news/politics/articles/2026-12-10/a-divided-us-congress-lurches-toward-a-weekend-government-shutdown"
+      },
+      {
+        "headline": "Fed Hikes Rates to 4.00%-4.25%, Defies Trump Pressure for Cuts",
+        "body": "The Federal Reserve raised its benchmark rate by a quarter point in a unanimous 12-0 vote on December 9, its second hike of 2026 following a similar move in September, lifting the target range to 4.00%-4.25% as inflation remains near 3.7%. Chair Kevin Warsh said financial conditions have tightened since the September move and signaled at least two more increases are likely in 2027. The decision came days after President Trump publicly demanded a 'giant' rate cut; Warsh told reporters he never personally received an email from Trump's staff pressuring Fed governors and insisted the central bank's independence was intact.",
+        "source": "CNBC/Al Jazeera",
+        "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+      },
+      {
+        "headline": "Supreme Court Signals Support for Trump's Third-Country Deportation Policy",
+        "body": "Justices on Wednesday pressed Solicitor General John Sauer on the administration's practice of deporting migrants to third countries rather than their homelands, with the bench appearing to lean toward upholding the policy. The arguments came just after a Senate report found deportees were being sent to nations with troubling human rights records and corruption problems, including the Central African Republic. A ruling could reshape due-process protections for noncitizens facing removal and expand executive latitude over where deportees are sent.",
+        "source": "AP/Democracy Now",
+        "url": "https://www.democracynow.org/2026/12/10/headlines"
+      },
+      {
+        "headline": "Senate Democrats Move to Create Atomic-Energy-Style AI Oversight Panel",
+        "body": "The incoming Senate Democratic caucus voted Wednesday night to pursue a bipartisan, bicameral Joint Select Committee on AI modeled on the 1946 Joint Committee on Atomic Energy that once oversaw nuclear technology, according to Senator Elissa Slotkin of Michigan. Unlike typical study-only select committees, this panel would carry actual legislative authority to write AI rules rather than just issue reports. The vote does not create the committee outright; Slotkin says she aims to win over Senate Republicans and House members by early January when Democrats take control of both chambers, building on her earlier proposals for an AI Safety Agency and an AI Bill of Rights.",
+        "source": "Washington Post/CDO Magazine",
+        "url": "https://www.washingtonpost.com/nation/2026/12/10/senate-democrats-move-create-joint-select-committee-ai/"
+      }
+    ],
+    "pacific": {
+      "pacificCommand": [
+        {
+          "headline": "Tokyo Finalizes $439 Billion Five-Year Defense Buildup, Expands Spending Definition",
+          "body": "Japan is locking in a roughly 70 trillion yen ($439 billion) five-year defense plan, a 63% jump over the current target, as part of a broader overhaul of its three core security documents due by Cabinet decision in mid-to-late December. The push follows pressure from U.S. Defense Secretary Pete Hegseth for Tokyo to shoulder more of the regional security burden, and Prime Minister Sanae Takaichi's government plans to broaden the definition of 'defense spending' to include AI and space programs to help hit Washington's informal 3.5%-of-GDP benchmark. Some ruling-party lawmakers are pushing an even higher figure above 86 trillion yen, while Nikkei reported December 10 that Japan still lags the Trump administration's spending targets despite already reaching 2% of GDP ahead of schedule.",
+          "source": "Nikkei Asia / tilt.now",
+          "url": "https://asia.nikkei.com/politics/defense/us-keeps-defense-spending-pressure-on-japan-eyeing-china-s-rise"
+        },
+        {
+          "headline": "Manila Draws Multinational Rebuke of Beijing After Water-Cannon Clash",
+          "body": "New Zealand, South Korea and Australia issued formal statements this week condemning what they called 'dangerous actions' by the China Coast Guard against a Philippine vessel near Ilocos Norte on December 5, joining earlier U.S. criticism from Ambassador Lee Lipton. The incident involved a Chinese coast guard ship repeatedly crossing the bow of the Philippine vessel Teresa Magbanua near a Chinese research ship, raising collision risk though no injuries were reported. The widening diplomatic chorus underscores how Manila has increasingly internationalized its South China Sea disputes, pulling in Quad and other partners to publicly back its claims under UNCLOS.",
+          "source": "Manila Times",
+          "url": "https://www.manilatimes.net/2026/12/08/news/three-more-countries-call-out-china-coast-guard-over-dangerous-actions-vs-ph-vessel/2485509"
+        },
+        {
+          "headline": "Australia Locks In Attack-Submarine Role as First AUKUS Hardware Ships Out",
+          "body": "U.S. Secretary of War Pete Hegseth said December 5 at the Reagan National Defense Forum that Australia will build out its force around acquiring attack submarines aimed at 'first island chain denial,' confirming a cost-sharing deal worth more than $5 billion for Submarine Rotational Force West infrastructure reached in May. Separately, Australian industry delivered its first domestically manufactured component — a propulsion-system handwheel — for a U.S. Navy Virginia-class submarine, installed on USS Colorado during a recent maintenance period. The milestone, announced December 10-11, is part of a broader vendor-qualification push preparing Australian suppliers for the SSN-AUKUS build program.",
+          "source": "Wisevoter / Australian Submarine Agency",
+          "url": "https://wisevoter.com/world/2026/12/09/us-australia-attack-submarines-island-chain"
+        }
+      ],
+      "pacingThreat": [
+        {
+          "headline": "Beijing and Tokyo Trade Accusations Over East China Sea Patrols",
+          "body": "China said it conducted 'combat readiness patrols' over the East China Sea in response to alleged Japanese 'provocations,' a claim Japan's Defense Ministry rejected as unacceptable, insisting the Self-Defense Forces were operating lawfully. The spat adds friction to an already tense bilateral relationship as Tokyo weighs nuclear-propelled submarines and finalizes a major defense-strategy revision explicitly framed around deterring China. Neither side has detailed the scope of the patrols, but the exchange reflects the steady drumbeat of gray-zone pressure accompanying Japan's defense buildup.",
+          "source": "Straits Times via regional reporting",
+          "url": "https://thebostonreport.com/2026/12/02/japan-military-buildup-record-defense-budget-china"
+        },
+        {
+          "headline": "Satellite Imagery Shows PLA Rehearsing Civilian-Ship Invasion Logistics",
+          "body": "Open-source analysis from AEI and geospatial firm ingeniSPACE documented a weeks-long PLA amphibious exercise at Dacheng Bay in Fujian, where Chinese forces linked civilian vessels into a makeshift floating bridge to test troop-landing methods, first spotted via satellite on November 1. Analysts note the PLA's dedicated military sealift capacity remains limited, and Beijing expanded its National Defense Mobilization Law in August specifically to ease requisitioning of civilian ships for military use. Taiwan's Ministry of National Defense says it has detected no signs of an imminent large-scale drill tied to the exercise, but separately logged 59 PLA aircraft sorties around the island between November 30 and December 6 — a 37% jump from the prior week, with 47 entering Taiwan's ADIZ.",
+          "source": "American Enterprise Institute / Taipei Times",
+          "url": "https://www.aei.org/commentary/china-taiwan-update-december-1-2026/"
+        },
+        {
+          "headline": "Taiwan Debuts Drone Tactics in Live-Fire Drill as Eastern Flank Hardens",
+          "body": "Taiwan's military held a live-fire exercise in Taitung County on December 8 that for the first time incorporated drone operations, with the Second Combat Zone framing it as both a training assessment and a signal of resolve. The drill comes as increasingly frequent PLA naval and air activity off Taiwan's eastern coast — once considered a secure rear area — raises concern it could become a front line in any blockade or invasion scenario. Military officials said data collected will help refine future unmanned-systems tactics as Taipei adapts to the PLA's shifting operational posture.",
+          "source": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/military/article/3377266/drones-debut-taiwan-live-fire-drill-pla-piles-pressure-its-eastern-side"
+        }
+      ]
+    },
+    "europe": {
+      "ukraineRussia": [
+        {
+          "headline": "Putin Uses Year-End Press Conference to Claim Accelerating Gains, Shifts Forces to Kaliningrad",
+          "body": "At his annual year-end press conference on December 10, Vladimir Putin claimed Russian forces seized roughly 8,100 square kilometers of Ukrainian territory in 2026 and that the advance is speeding up, with capturing all of Donetsk region still the Kremlin's primary objective. He also announced additional military deployments to Kaliningrad. Ukrainian officials and the Institute for the Study of War have pushed back, saying Moscow's monthly gains have not shown a steady acceleration and disputing Russia's claim to have taken the Zaporizhzhia town of Orikhiv.",
+          "source": "withua.org",
+          "url": "https://withua.org/news/ukraine-brief-2026-12-10/"
+        },
+        {
+          "headline": "Mass Overnight Drone Barrage Hits Chernihiv Shopping Center, Kills Scientists at Nuclear Facility",
+          "body": "Russia fired 105 attack drones at Ukraine overnight into December 10, with air defenses downing 81; a strike on a shopping center in Chernihiv has now killed one person and injured 35, including seven children, while other drones damaged homes in Zaporizhzhia and Kyiv and knocked out power in Ternopil. Separately, an explosion at a Russian nuclear research facility reportedly killed six people, including scientists said to be working on experimental weapons systems, adding to the war's mounting toll on both sides' infrastructure and personnel.",
+          "source": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
+        }
+      ],
+      "europe": [
+        {
+          "headline": "Poland's Top General Warns NATO Still Lacks Air Defenses to Counter Russia",
+          "body": "Poland's chief of the general staff cautioned allies that NATO remains well short of its own benchmark of 1,467 ground-based air defense units needed to protect the alliance's skies, even as Secretary General Mark Rutte insists the 32-member bloc is 'more powerful' than Russia and cannot be defeated. Analysts note Europe still relies heavily on US-provided enablers such as satellite intelligence, long-range strike and strategic airlift, a gap drawing renewed urgency following reports of a Russian troop buildup near Kaliningrad and Estonia.",
+          "source": "Euromaidan Press",
+          "url": "https://euromaidanpress.com/2026/12/10/rutte-tells-moscow-nato-cant-be-beaten-polands-top-general-says-it-cant-protect-its-own-skies/"
+        },
+        {
+          "headline": "Europe Heads Into Its Toughest Winter Energy Test Since 2022",
+          "body": "The EU entered this heating season with natural gas inventories at their lowest level since 2013, and disruptions tied to the Strait of Hormuz are intensifying competition with Asian buyers for scarce LNG cargoes. A recent 'dunkelflaute' stretch of low wind sent German day-ahead power prices up 135% to roughly 558 euros per megawatt-hour on December 3, forcing Italian steelmakers including the Pittini Group and AFV Beltrame to halt production and reviving fears of industrial flight from the continent.",
+          "source": "Oilprice.com",
+          "url": "https://oilprice.com/Energy/Energy-General/Europe-Faces-Its-Toughest-Winter-Energy-Test-Since-2022.amp.html"
+        }
+      ]
+    },
+    "middleEast": [
+      {
+        "headline": "Gadi Eisenkot Sworn In as Israel's 15th Prime Minister, Ousting Netanyahu",
+        "body": "Israel's Knesset confirmed a new minority government on December 10, formally swearing in Gadi Eisenkot as prime minister and ending Benjamin Netanyahu's tenure after coalition defections, including a break by a Yisrael Beytenu lawmaker. European leaders quickly congratulated Eisenkot, with some urging him to curb West Bank settlement expansion and violence and to ease conditions for Palestinians in Gaza.",
+        "source": "Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog-december-10-2026/"
+      },
+      {
+        "headline": "Iran Shutters Schools Nationwide to Save Energy as Naval Blockade Squeezes Oil Revenue",
+        "body": "Iran ordered schools and government offices closed across roughly half the country for more than a week to conserve fuel, as a US-led naval blockade is estimated by American military officials to have cut off about $35 billion in Iranian oil revenue. IRGC spokesman Hossein Mohebbi nonetheless insisted Tehran will keep 'the Strait of Hormuz... under Iran's control forever,' highlighting how the prolonged standoff with Washington is straining an economy sitting atop the world's second-largest gas reserves.",
+        "source": "Arab News",
+        "url": "https://www.arabnews.com/"
+      },
+      {
+        "headline": "Saudi-Houthi Clashes Escalate After Riyadh Tower Strike",
+        "body": "Fighting between Saudi Arabia and Yemen's Houthi movement intensified this week after a Houthi strike hit a tower in Riyadh and injured 13 people, prompting a wave of Saudi-led air strikes on Houthi-held Sanaa, the port city of Hodeidah, and the Taiz and Dhamar governorates. The flare-up, among the sharpest in months, comes as Riyadh also extends a $150 million fuel grant intended to shore up Yemen's strained power supply.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/middle-east/"
+      }
+    ],
+    "techAI": {
+      "aiCompetition": [
+        {
+          "headline": "Frontier AI Funding Triples to $325 Billion in 2026 as Field Broadens Beyond OpenAI and Anthropic",
+          "body": "Crunchbase's December 9 analysis shows foundational AI investment hit $325 billion for the year, up 275% from 2025, with the growth no longer concentrated solely in the two biggest labs. Even excluding OpenAI and Anthropic, model developers pulled in $97 billion, up from $29 billion a year earlier, while sixteen other frontier labs each raised at least $1 billion. The data signals that venture capital now views the frontier-AI race as a multi-contender field rather than a two-horse contest, with physical AI and infrastructure funding also more than doubling in the same period.",
+          "source": "Crunchbase News via Superpower Daily",
+          "url": "https://superpowerdaily.com/posts/crunchbase-finds-ai-lab-funding-more-than-tripled-even-excluding-openai-and-anthropic"
+        },
+        {
+          "headline": "Magic Walks Away From Frontier Model Race Despite $10 Billion Offer, Pivots to AI Safety",
+          "body": "Coding-focused AI lab Magic, co-founded by Eric Steinberger, announced it is exiting the race to build frontier models and will instead focus on alignment and safety research, operating as what it calls 'Longrun.' Steinberger revealed the company turned down a venture financing offer valuing it at a $10 billion headline figure, saying the terms were too restrictive for the direction he wanted to take the lab. The move is notable given Magic had previously raised roughly $515 million and was seen as a serious contender in long-context coding models.",
+          "source": "The Defiant via Crypto Briefing",
+          "url": "https://cryptobriefing.com/magic-exits-frontier-ai-race-alignment/"
+        }
+      ],
+      "cyberEmerging": [
+        {
+          "headline": "NSA and AI Labs Scramble as AI-Discovered Crypto Weakness Threatens Encryption Timeline",
+          "body": "The NSA has told operators of national security systems to accelerate migration to post-quantum cryptography after AI-assisted mathematical research raised fears that elliptic curve cryptography could be broken sooner than expected. In response, Anthropic announced on December 9 that Claude may no longer be used to develop new or improved methods for breaking widely used cryptographic systems, while Google confirmed Chrome will stop trusting certificate authority keys using ECDSA P-256 starting March 15, 2027. Both OpenAI and Anthropic have reportedly moved up their own post-quantum migration timelines to the first half of 2027, underscoring how AI's cryptanalytic power is now reshaping core internet security infrastructure.",
+          "source": "The Hacker News / NYT via industry briefings",
+          "url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261209/"
+        },
+        {
+          "headline": "FBI Warns AI-Driven Hacks Now Reach Full Breach in Under Three Hours",
+          "body": "FBI official Jason Bilnoski told CNBC that AI-powered intrusion tools have compressed attacks that once took weeks or months down to a matter of hours, with some incidents reaching data exfiltration in under three hours. The warning coincided with a White House Super Intelligence Task Force cybersecurity roundtable on December 9 led by Vice President JD Vance and attended by executives including Jamie Dimon and David Solomon, focused on hardening critical infrastructure against machine-speed attacks. Major tech firms including Amazon, Google, Microsoft, Apple and Oracle issued a joint statement backing the NSA's call for faster defensive measures.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html"
+        }
+      ]
+    },
+    "cities": {
+      "lasVegas": [
+        {
+          "headline": "Sunrise Children's Hospital Acquires Heart Center in $25M Expansion",
+          "body": "Sunrise Children's Hospital is absorbing a pediatric heart program and investing $25 million in upgrades, continuing nearly four decades of collaboration between the two institutions even as the region continues struggling with a shortage of pediatric specialists. The move is aimed at expanding cardiac care access for Southern Nevada children who currently often have to travel out of state for specialized treatment.",
+          "source": "Las Vegas Sun",
+          "url": "https://lasvegassun.com/"
+        },
+        {
+          "headline": "UNLV Confirms Hey Reb! Mascot Won't Return, Search for Replacement Begins",
+          "body": "UNLV President Chris Heavey announced this week that the university's retired mascot, Hey Reb!, will not be brought back, kicking off a search for a new mascot identity. The announcement comes as the university grapples with a steep enrollment drop of more than 10,000 students this fall, adding pressure on campus leadership to reshape its public image.",
+          "source": "Las Vegas Sun",
+          "url": "https://lasvegassun.com/"
+        },
+        {
+          "headline": "Walton-Laurie Group's NBA Expansion Bid for Las Vegas Advances",
+          "body": "An NBA committee has forwarded the Las Vegas expansion bid led by Walmart heiress Nancy Walton Laurie and her husband Bill Laurie to the league's full ownership group for consideration, with Raiders and Aces owner Mark Davis now joining the ownership group. The development marks a significant step toward the city potentially landing its first NBA franchise.",
+          "source": "Las Vegas Review-Journal",
+          "url": "https://www.reviewjournal.com/"
+        }
+      ],
+      "nellis": [
+        {
+          "headline": "Navy Exercises $3.95B F-35 Sustainment Option Covering Nellis Fleet",
+          "body": "The U.S. Navy has exercised a $3.95 billion contract option with Lockheed Martin to continue logistics support for F-35 fighters through 2027, a deal managed by Naval Air Systems Command that covers jets flown by the Air Force, Marine Corps, Navy and international partners. Nellis Air Force Base, home to F-35A maintenance crews from the 826th Aircraft Maintenance Squadron, is among the installations that benefit from the continued sustainment pipeline as the base simultaneously prepares for a separate billion-dollar campus to support the Air Force's next-generation F-47 fighter program.",
+          "source": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/10/lockheed-f35-logistics-support/"
+        }
+      ]
+    },
+    "feelGood": [
+      {
+        "headline": "Airmen Deliver Record Christmas Aid Haul to Remote Pacific Islands",
+        "body": "Air Force aircrews from four nations are dropping a record 300 bundles of food, supplies and gifts onto 60 isolated Pacific islands as part of the 10-day Operation Christmas Drop, the longest-running humanitarian airlift mission in the world, based out of Andersen Air Force Base in Guam. Mission commander Capt. Mike Whalen described islanders waving up at the C-130J crews as the bundles floated down, capping a mission combining military airdrop training with genuine holiday relief for communities with few other supply links.",
+        "source": "Stars and Stripes",
+        "url": "https://www.stripes.com/branches/air_force/2026-12-09/operation-christmas-drop-micronesia-23709017.html"
+      },
+      {
+        "headline": "Michael Jordan Gives $20 Million to Help Retired NBA Players With Medical Bills",
+        "body": "Basketball legend Michael Jordan donated $20 million through the NBA and National Basketball Players Association to help former players cover serious health care costs after their careers end. Former Chicago Bulls center Eddy Curry, who has dealt with his own post-career heart diagnosis, praised the gesture as deeply meaningful for athletes facing mounting medical expenses once the game and its income are gone.",
+        "source": "The Source",
+        "url": "https://thesource.com/2026/12/09/michael-jordan-donates-20-million-to-help-retired-nba-players-cover-healthcare-costs/"
+      },
+      {
+        "headline": "Pennsylvania Woman's Facebook Kidney Donation Turns Strangers Into Family",
+        "body": "A Bucks County woman decided to donate a kidney to a man she'd never met after seeing his family's Facebook plea, eventually undergoing surgery at Temple Hospital to help physician assistant Stephen Beltle, whose health had declined after a COVID infection worsened his diabetes and blood pressure complications. Nearly three years later, the donor and recipient's families remain close, describing a bond that grew far beyond the operating room.",
+        "source": "6abc Philadelphia (WPVI)",
+        "url": "https://6abc.com/post/bucks-county-woman-donates-kidney-stranger-seeing-facebook-post-forming-lifelong-bond/20142958"
+      }
+    ],
+    "onThisDay": [
+      {
+        "year": "1901",
+        "event": "The first Nobel Prizes were awarded in Stockholm, honoring achievements in physics, chemistry, medicine, literature, and peace."
+      },
+      {
+        "year": "1948",
+        "event": "The United Nations General Assembly adopted the Universal Declaration of Human Rights in Paris."
+      },
+      {
+        "year": "1898",
+        "event": "The Treaty of Paris was signed, officially ending the Spanish-American War."
+      },
+      {
+        "year": "1869",
+        "event": "The Wyoming Territory granted women the right to vote, a first in United States history."
+      }
+    ]
+  },
+  "topPicks": [
+    {
+      "headline": "Fed Hikes Rates to 4.00%-4.25%, Defies Trump Pressure for Cuts",
+      "teaser": "The central bank's defiant rate hike signals deepening tension between monetary policy and the White House."
+    },
+    {
+      "headline": "Supreme Court Signals Support for Trump's Third-Country Deportation Policy",
+      "teaser": "A likely ruling could reshape US immigration enforcement by allowing deportations to nations migrants have no ties to."
+    },
+    {
+      "headline": "Gadi Eisenkot Sworn In as Israel's 15th Prime Minister, Ousting Netanyahu",
+      "teaser": "A major political shake-up in Israel brings a former military chief to power, reshaping regional dynamics."
+    }
+  ]
+}
