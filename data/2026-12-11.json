@@ -1,0 +1,278 @@
+{
+  "date": "Friday, December 11, 2026",
+  "generatedAt": "Fri, Dec 11, 6:27 PM PST",
+  "breaking": {
+    "headline": "Suspected Foreign Hackers Breach U.S. Cyber Command Networks",
+    "body": "NBC News reported on December 10 that at least two U.S. Cyber Command networks were penetrated by outside hackers, who also attempted to compromise broader Pentagon systems, according to two unnamed sources. The intrusion follows a string of recent breaches at the FBI and CIA that officials increasingly link to China, with the New York Times warning the pattern signals a fast-worsening threat environment. The timing is striking given Cyber Command's own mandate to unify U.S. offensive and defensive cyberspace operations, and it lands amid simultaneous crises with Iran and rising friction with Beijing.",
+    "source": "The National (via NBC News)",
+    "url": "https://thenationalnews.com/future/technology/2026/12/10/us-cyber-command-hack-security"
+  },
+  "tabs": {
+    "defense": {
+      "defense": [
+        {
+          "headline": "Senators Press NORTHCOM Nominee Over Iran War Fallout",
+          "body": "At a December 10 Senate Armed Services confirmation hearing, lawmakers from both parties challenged Lt. Gen. Patrick Frank, nominated to lead U.S. Northern Command, over his handling as CENTCOM's deputy commander of the investigation into the Iranian strike on the Port of Shuaiba that killed six U.S. troops. Senators also criticized his rosy assessment of the Iran campaign's achievements, reflecting bipartisan unease on Capitol Hill about how the war has unfolded.",
+          "source": "Just Security (Early Edition)",
+          "url": "https://www.justsecurity.org/178219/early-edition-december-11-2026/"
+        },
+        {
+          "headline": "House Passes Symbolic Vote to End Iran Hostilities",
+          "body": "The House approved a concurrent resolution, 213-208, on December 10 directing withdrawal of U.S. forces from combat against Iran absent explicit congressional authorization; four Republicans joined Democrats behind the measure from Rep. Thomas Massie, though it carries no legal force and will not reach President Trump's desk. The vote came as Iran closed schools and universities in several provinces for at least ten days to conserve energy amid shortages worsened by the U.S. naval blockade and war damage, even as Trump continues to insist the United States is winning the conflict.",
+          "source": "AND Magazine Morning Brief",
+          "url": "https://andmagazine.substack.com/p/morning-brief-11-december-2026"
+        },
+        {
+          "headline": "NATO Mission Formally Takes Over U.S. Army's Ukraine Support Role",
+          "body": "A U.S. official confirmed on the sidelines of the LandEuro conference in Wiesbaden, Germany on December 9 that NATO's Security Assistance and Training for Ukraine command has assumed the duties of the now-disbanded U.S. Army Security Assistance Group-Ukraine. Washington will still provide munitions, intelligence-sharing and battlefield lessons-learned support through U.S. European Command, but officials warned that anticipated reductions in American force posture could strain allies trying to fill the gap and sustain deterrence against Russia.",
+          "source": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/as-nato-group-takes-over-from-us-armys-ukraine-outfit-allies-stepping-up-official/"
+        }
+      ],
+      "acquisitions": [
+        {
+          "headline": "18 States Vie to Host Pentagon's 25,000-Troop Nuclear-Powered Base",
+          "body": "The Pentagon disclosed on December 10 that eighteen states have nominated roughly three dozen candidate sites for a planned new installation capable of hosting up to 25,000 troops, to be powered by small modular nuclear reactors with hardened microgrids and closed-loop water recycling. Assistant Secretary of Defense Dale Marks, who is overseeing the competition launched by Defense Secretary Pete Hegseth in late September, will now send formal acceptance letters to participating governors as evaluation of the sites continues.",
+          "source": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/10/us-states-new-base/"
+        },
+        {
+          "headline": "Congress Moves to Force Transparency on Pentagon's Fast-Track Contracting Tool",
+          "body": "House and Senate negotiators working on the FY-27 National Defense Authorization Act have reportedly agreed on language requiring the Pentagon to publicly report its use of Other Transaction Authority agreements, a streamlined contracting mechanism increasingly used to rapidly field new technology outside standard procurement rules. The push for oversight comes as lawmakers scrutinize the Defense Department's growing reliance on OTAs for autonomous systems and AI acquisition amid broader fights over the proposed $1.5 trillion defense budget.",
+          "source": "Inside Defense (INSIDER Daily Digest)",
+          "url": "https://insidedefense.com/insider/insider-daily-digest-december-10-2026"
+        }
+      ]
+    },
+    "us": [
+      {
+        "headline": "Congress Clears Stopgap Bill to Avert Midnight Shutdown",
+        "body": "The Senate advanced a House-passed funding measure on an 85-14 vote Thursday night, with final passage and a Trump signature expected before the midnight Friday deadline. The stopgap keeps most federal agencies funded through March 19, 2027, after last-minute disputes over Iran war funding and a daylight-saving-time rider nearly derailed the deal. Senators Tammy Duckworth and Tim Kaine had pushed to attach language cutting off funding for military operations against Iran, but that provision was stripped from the final text.",
+        "source": "Democracy Now",
+        "url": "https://www.democracynow.org/2026/12/11/headlines"
+      },
+      {
+        "headline": "Nvidia's Huang Apologizes to Congress Over China Chip-Diversion Scandal",
+        "body": "Nvidia CEO Jensen Huang gave a closed-door apology to the House Intelligence Committee on Thursday, acknowledging poor judgment after an affair with a Megaspeed executive suspected of Chinese intelligence ties and of helping the firm reroute export-restricted chips to China. Nvidia's board separately disclosed pending federal investigations tied to the matter, drawing sharp bipartisan criticism from lawmakers on the panel. The episode adds fresh scrutiny to chip-export enforcement just as Washington debates tighter controls on advanced AI hardware sales.",
+        "source": "Democracy Now",
+        "url": "https://www.democracynow.org/2026/12/11/headlines"
+      },
+      {
+        "headline": "House Passes Five-Year Farm Bill, Delaying SNAP Cuts Two Years",
+        "body": "The House approved a bipartisan farm and food-assistance package Thursday that postpones further reductions to the Supplemental Nutrition Assistance Program for two years, though it does not reverse benefit cuts already enacted under the prior reconciliation law that had stripped aid from roughly 6 million people. The bill now moves to the Senate, where leaders say floor time will be scarce amid the shutdown fight. Companion measures, including the BARK Act expanding pet-food access through shelters and food banks, also advanced this week.",
+        "source": "The Washington Post",
+        "url": "https://www.washingtonpost.com/politics/"
+      },
+      {
+        "headline": "House Rebukes Trump With Fourth War-Powers Vote on Iran",
+        "body": "The House narrowly passed a war-powers resolution Thursday directing the president to end hostilities against Iran absent congressional authorization, marking the fourth such measure and the first floor verdict on the conflict since Republicans' heavy midterm losses in November. The vote is largely symbolic since it is unlikely to survive the Senate or a presidential veto, but it signals eroding GOP unity on the administration's Iran policy. Separately, unrelated defense and surveillance authorization bills stalled in the House this week, another setback for Republican leadership's year-end agenda.",
+        "source": "ru4people (Morning News Update)",
+        "url": "https://ru4people.substack.com/p/morning-news-update-december-11-2026"
+      }
+    ],
+    "pacific": {
+      "pacificCommand": [
+        {
+          "headline": "Takaichi Unveils Record 411 Billion Dollar Five-Year Defense Buildup",
+          "body": "Japanese Prime Minister Sanae Takaichi announced on Friday that Tokyo will spend 66.3 trillion yen (about 411 billion dollars) on defense over fiscal 2027-2031, roughly 50 percent more than the current five-year plan, with total security-related spending reaching about 90 trillion yen (558 billion dollars) once AI, space and industrial-base funding are folded in. The plan, which Takaichi's cabinet hopes to approve on December 18 alongside revisions to Japan's three core security documents, would push annual defense outlays to about 13.5 trillion yen by FY2031, near 3 percent of GDP, citing deepening threats from China, Russia and North Korea. The figure nonetheless falls short of the roughly 3.5-percent-of-GDP 'global standard' Washington has pushed allies toward, setting up possible friction with the Pentagon.",
+          "source": "Washington Post / Bloomberg",
+          "url": "https://www.washingtonpost.com/world/2026/12/11/japan-takaichi-defense-spending/adcec384-f584-11f1-86fa-1c77a3d526b5_story.html"
+        },
+        {
+          "headline": "North Korea Fires Two Ballistic Missiles, Tracked Closely by Tokyo",
+          "body": "Japan's Ministry of Defense reported that North Korea launched two ballistic missiles on Wednesday, December 9, the latest in a string of Pyongyang tests monitored by Japan's air and missile-defense network. The launches came the same week Japan's Ground Self-Defense Force operationalized a second battery of its Type 25 Hyper Velocity Gliding Projectile system at Camp Kamifurano in Hokkaido, illustrating Tokyo's parallel push to field longer-range strike and intercept capability against regional missile threats.",
+          "source": "USNI News",
+          "url": "https://news.usni.org/2026/12/11/usni-news-western-pacific-pulse-dec-11-2026"
+        },
+        {
+          "headline": "US Army Shifts Tomahawk-Capable Missile Unit Into Indo-Pacific Command",
+          "body": "The US Army has reassigned its Typhon missile battalion, capable of firing Tomahawk cruise missiles, from a Europe-oriented command to the 7th Infantry Division's Multi-Domain Command-Pacific, officials confirmed December 11. The move brings the Fort Drum, New York-based unit directly into Indo-Pacific contingency planning, giving theater planners a new ground-based long-range strike option while reducing the long-range fires capacity available to US European Command in a crisis.",
+          "source": "Army Recognition",
+          "url": "https://www.armyrecognition.com/news/army-news/2026/u-s-army-shifts-tomahawk-capable-missile-battalion-from-europe-to-indo-pacific-command"
+        }
+      ],
+      "pacingThreat": [
+        {
+          "headline": "China Coast Guard Water-Cannons Philippine Vessel; Allies Pile On",
+          "body": "China's coast guard acknowledged firing a water cannon at a Philippine coast guard ship on December 5 near the Chinese research vessel Tan Suo Er Hao, claiming the Philippine crew ignored warnings while approaching Chinese-claimed waters off Ilocos Norte. Manila said the Chinese vessel repeatedly cut across the bow of its ship, the Teresa Magbanua, creating a serious collision risk in an area closer to the Philippine archipelago than past flashpoints like Second Thomas Shoal. By December 8, the United States, New Zealand, South Korea and Australia had all publicly condemned the maneuvers as dangerous and destabilizing, while China's embassy in Manila insisted the coast guard's actions were lawful.",
+          "source": "NBC News / Manila Times",
+          "url": "https://www.nbcnews.com/world/china/south-china-sea-clash-us-backs-philippines-china-fires-water-cannon-pa-rcna613243"
+        },
+        {
+          "headline": "Zhuhai Airshow Offers Rare Window Into PLA's Future Force",
+          "body": "China's biennial Zhuhai Airshow, running December 7-13, publicly displayed the J-35 stealth fighter and the PLA Navy's newest Type 055 guided-missile destroyer, Zhuhai, the eleventh hull of its class, alongside new systems from state manufacturers Norinco, AVIC and CASIC. Analysts highlighted the show's heavy emphasis on networked unmanned and counter-drone systems as a signal of evolving PLA operational concepts, though most of the newly unveiled hardware remains untested in actual combat.",
+          "source": "American Enterprise Institute",
+          "url": "https://aei.org/commentary/china-taiwan-update-december-11-2026"
+        },
+        {
+          "headline": "Taiwan Logs Record Week of PLA Incursions",
+          "body": "Taiwan's Ministry of National Defense tallied 78 PLA aircraft sorties between November 30 and December 6, with 62 entering Taiwan's Air Defense Identification Zone and 59 crossing the Strait's median line. Activity peaked on December 5 with 42 sorties in a single day, 33 of which crossed the median line, while PLAN and Chinese government ships were detected 61 times over the same week, underscoring Beijing's sustained gray-zone pressure campaign short of outright escalation.",
+          "source": "Zona Militar",
+          "url": "https://www.zona-militar.com/en/2026/12/10/from-j-16-fighters-to-h-6k-bombers-taiwan-recorded-78-chinese-military-aircraft-sorties-in-just-seven-days/"
+        }
+      ]
+    },
+    "europe": {
+      "ukraineRussia": [
+        {
+          "headline": "Russia Unleashes Mass Strikes as Car Bomb Kills Senior Ukrainian Commander in Kyiv",
+          "body": "Russia launched one of its most intense bombardments of the war overnight into Friday, firing 16 ballistic missiles at Kyiv and Dnipro within an hour alongside cruise missiles from Tu-160 bombers, more than 150 attack drones, and strikes across 12 regions that killed at least 13-20 people. Separately, a car bombing in central Kyiv killed four people, including senior army officials reportedly among them deputy Operational Command North commander Brig. Gen. Serhii Sirchenko, prompting Ukraine's Security Service to open a terrorism probe and accuse Moscow of involvement. Two Russian drone strikes on buses in Zaporizhzhia killed roughly 25 more people, making it one of the deadliest single days of the nearly five-year war. Zelensky said Russia is deliberately targeting electricity, water and bridges as winter sets in, and is pressing for the issue to be raised at next week's G20 summit.",
+          "source": "Al Jazeera / Washington Times",
+          "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"
+        },
+        {
+          "headline": "Trump Announces Putin, Zelensky Both Back Holiday Ceasefires",
+          "body": "President Trump said after separate calls with Vladimir Putin and Volodymyr Zelensky that both leaders agreed to temporary ceasefires over the New Year and Orthodox Christmas holidays, with proposed pause windows of December 24-26, December 31-January 2, and January 6-8. Moscow confirmed the arrangement, and Zelensky said on social media that Ukraine supports the plan after what Trump called a productive call with Putin. The announcement came the same day as some of the war's bloodiest strikes, underscoring the gap between diplomatic gestures and battlefield reality; a related prisoner exchange is expected to allow more than 3,400 people to return home.",
+          "source": "Al Jazeera / Euronews",
+          "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+        }
+      ],
+      "europe": [
+        {
+          "headline": "Poland's Top General Warns NATO Lacks Air Defenses to Counter Russia",
+          "body": "Poland's top general warned fellow NATO members in a letter that the alliance cannot adequately protect its own skies, even as Secretary General Mark Rutte told Moscow on December 1 that NATO's 32 members are collectively more powerful than Russia and cannot be defeated. Analysts note NATO's stated targets call for 1,467 ground-based air defense units, while the alliance still relies heavily on the United States for battlefield command and control, satellite intelligence, strategic airlift and long-range strike. In response, Sweden has deployed a Patriot air and missile defense system to Poland, and Rutte visited France's Île Longue submarine base this week as part of broader reassurance efforts across the alliance's eastern and northern flanks.",
+          "source": "Euromaidan Press / Defense News",
+          "url": "https://euromaidanpress.com/2026/12/10/rutte-tells-moscow-nato-cant-be-beaten-polands-top-general-says-it-cant-protect-its-own-skies/"
+        },
+        {
+          "headline": "Record Migrant Surge to Canary Islands Puts Spain Back in EU's Crosshairs",
+          "body": "Frontex data released Friday showed nearly 17,000 migrants reached or attempted to reach Spain's Canary Islands in November, a 522% year-on-year jump that made it the busiest month on record since the EU border agency began tracking irregular crossings. The Atlantic route's 73% rise stands in sharp contrast to a 19% overall decline in irregular EU entries over the first 11 months of 2026, with Frontex calling the Canaries a striking exception; more than 870 migrants have died on the route this year according to the IOM. An EU diplomat said the spike without a new conflict driving it signals deeper flaws in Europe's migration management system, as Brussels separately pressures member states to improve deportation and return rates for rejected asylum seekers.",
+          "source": "Euronews / Frontex",
+          "url": "https://www.yahoo.com/news/world/articles/spain-back-eu-migration-spotlight-145850843.html"
+        }
+      ]
+    },
+    "middleEast": [
+      {
+        "headline": "Gadi Eisenkot Sworn In as Israeli PM, Ending Netanyahu's Rule",
+        "body": "Gadi Eisenkot was confirmed as Israel's prime minister this week, ousting Benjamin Netanyahu and becoming the country's first Mizrahi premier, with his coalition built on support from Arab-led parties. Eisenkot pledged on his first full day in office to bolster military ranks and signaled plans to restore Israel's international standing, while Netanyahu, who was removed from office for only the second time since 2009, called supporters onto the streets to protest the new government. The UAE has already invited Israel's new foreign minister to visit, and the Palestinian Authority voiced hope that Eisenkot could prove a genuine partner for renewed peace efforts.",
+        "source": "Arab News / Reuters",
+        "url": "https://www.arabnews.com/"
+      },
+      {
+        "headline": "Houthis Order Evacuation of Jeddah Port, Riyadh Tower Hit as Saudi-Yemen Escalation Deepens",
+        "body": "Houthi military spokesman Yahya Saree issued an evacuation warning for Saudi Arabia's Jeddah port and Riyadh's King Abdullah Financial District on Friday, as video emerged showing damage to Riyadh's landmark Kingdom Tower from an earlier Houthi strike. Saudi air defenses intercepted a separate drone aimed at the kingdom's western region, prompting a US security alert urging citizens in the region to stay alert amid fears hostilities could escalate rapidly. The US military said a naval blockade has already cut off roughly $35 billion in Iranian oil revenue, while inside Yemen, Houthi restrictions are tightening around the besieged city of Taiz, where the UN warns famine looms amid an 80% drop in aid trucks reaching the city.",
+        "source": "Gulf News / Arab News",
+        "url": "https://gulfnews.com/world/mena/middle-east-conflict-saudi-air-defences-down-houthi-drones-targeting-riyadh-rubio-pledges-unwavering-us-support-as-eisenkots-new-israeli-government-takes-shape-1.500779570"
+      },
+      {
+        "headline": "Iran Suspends Classes Across Most Provinces as Energy Crisis Sparks Student Protests",
+        "body": "Iran's government suspended in-person classes at schools and universities in at least 25 of the country's 31 provinces on December 10 to conserve energy amid a worsening power and gas shortage, despite the country holding the world's second-largest gas reserves. The move triggered protests at seven universities, including roughly 400-500 students who demonstrated at Tehran University on December 11 against the decision to empty dormitories and shift classes online. Iran's Science Ministry has since offered concessions allowing students to remain in dormitories while it seeks formal government approval, underscoring the regime's struggle to manage domestic fallout from sanctions and infrastructure strain.",
+        "source": "Arab News / Iran Update",
+        "url": "https://mezha.net/eng/news/mezha-73b4f71e23129ad678218b15_iran_update_"
+      }
+    ],
+    "techAI": {
+      "aiCompetition": [
+        {
+          "headline": "Congress Moves to Fold China Chip Crackdown Into NDAA Amid Nvidia Scandal",
+          "body": "Lawmakers are pushing to attach three bipartisan measures - the AI OVERWATCH Act, Chip Security Act and MATCH Act - to the FY2027 defense authorization bill, aiming to curb China's ability to obtain advanced U.S. semiconductors through both legal channels and smuggling networks. The AI OVERWATCH Act would force the Commerce Department to submit certain export-licensing decisions to Congress for review, a direct response to allegations that Singapore-based Megaspeed diverted advanced Nvidia Blackwell chips to China. The push accelerated after Nvidia CEO Jensen Huang's December 3 testimony before the Senate Banking Committee, with lawmakers warning that passage could mean further restrictions or outright bans on Nvidia's China sales.",
+          "source": "Yahoo Finance / Financial News",
+          "url": "https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html"
+        },
+        {
+          "headline": "Frontier AI Funding Outside OpenAI and Anthropic Triples to $97 Billion",
+          "body": "A Crunchbase News analysis published December 9 found that AI model developers outside OpenAI and Anthropic raised $97 billion in 2026, up from just $29 billion the prior year, with sixteen other labs - split evenly between Asia and Europe - each pulling in at least $1 billion. Total foundational AI investment for the year reached $325 billion, a 275 percent jump year-over-year. The surge signals that capital is beginning to diversify beyond the two dominant U.S. labs even as infrastructure and physical-AI investment categories more than doubled in parallel.",
+          "source": "Superpower Daily (citing Crunchbase News)",
+          "url": "https://superpowerdaily.com/posts/crunchbase-finds-ai-lab-funding-more-than-tripled-even-excluding-openai-and-anthropic"
+        }
+      ],
+      "cyberEmerging": [
+        {
+          "headline": "Trump Orders Agencies to Deploy AI Against Cyber Vulnerabilities",
+          "body": "President Trump signed National Security Presidential Memorandum 19, titled 'Strengthening American Cybersecurity in the Era of Super Intelligence,' on December 11, directing agencies to inventory their IT systems, use AI tools to detect and patch vulnerabilities, and review cybersecurity conditions attached to federal grants. The memo builds on June's Executive Order 14409 on advanced AI innovation and security, formalizing a shift toward treating AI-enabled threats as requiring agency-wide technical readiness rather than ad hoc fixes. The directive lands just as federal investigators are separately probing AI-assisted intrusions into state unemployment systems across at least 17 states.",
+          "source": "CASRAI",
+          "url": "https://casrai.org/news/trump-nspm-19-ai-cybersecurity-federal-agencies-2026"
+        },
+        {
+          "headline": "Newsom Signs Order on AI Kill-Switches, Self-Improvement Limits and Encryption",
+          "body": "California Gov. Gavin Newsom signed Executive Order N-16-26 on December 11, directing state agencies to draft emergency shutdown protocols for frontier AI models, design disclosure metrics for systems capable of recursive self-improvement, and replace weak encryption on state networks within 72 hours. The order binds state agencies rather than private labs but is meant to inform two pending bills - AB 1, the ASSURE Act, and SB 27, the Keeping Human Control of AI Act. It reflects California's continued effort to set AI safety precedents ahead of federal policy, even as the state's technology department works with its Cybersecurity Integration Center to counter AI- and quantum-enabled attacks.",
+          "source": "CASRAI",
+          "url": "https://casrai.org/news/newsom-ai-executive-order-emergency-shutoff-self-improvement-metrics-2026"
+        }
+      ]
+    },
+    "cities": {
+      "lasVegas": [
+        {
+          "headline": "Bally's Sues Athletics Over Las Vegas Ballpark Land Disputes",
+          "body": "Bally's filed a 118-page lawsuit against the Athletics on Dec. 11 detailing allegations over land access, construction staging and plans for a plaza at the new Las Vegas ballpark site. The filing signals a serious rift between the two parties as the stadium project moves toward construction, raising questions about whether the dispute could slow timelines. Neither side has issued a detailed public response to the specific claims yet.",
+          "source": "Las Vegas Review-Journal",
+          "url": "https://www.reviewjournal.com/"
+        },
+        {
+          "headline": "NBA Commissioner Tours Las Vegas Arena Sites, Calls Expansion 'Hopeful'",
+          "body": "NBA Commissioner Adam Silver confirmed he spent this week in Las Vegas touring potential arena locations, saying he remains hopeful that Las Vegas and Seattle will eventually get expansion franchises. The visit comes as Golden Knights owner Bill Foley has withdrawn his own bid for an NBA team, potentially opening the door for a different ownership group to pursue the valley's second major pro sports league addition.",
+          "source": "Las Vegas Review-Journal",
+          "url": "https://www.reviewjournal.com/"
+        },
+        {
+          "headline": "Bicyclist Killed in Southwest Las Vegas Collision",
+          "body": "A bicyclist died Friday morning after being struck by a pickup truck near Durango Drive and the southern 215 Beltway, Nevada Highway Patrol said. The crash was reported around 9:23 a.m.; the adult male cyclist was taken to a hospital with critical injuries and later died, while the pickup's driver remained at the scene and is cooperating with the investigation.",
+          "source": "News3LV (KSNV)",
+          "url": "https://news3lv.com/news/local/deadly-crash-southwest-las-vegas-valley-durango-215-beltway-nevada-highway-patrol-nhp-collision-fatal"
+        }
+      ],
+      "nellis": [
+        {
+          "headline": "Creech-Based Combat Drones Fly 1,700 Miles Unescorted for First Major Exercise",
+          "body": "Two General Atomics YFQ-42A Vengeance and two Anduril YFQ-44A Fury Collaborative Combat Aircraft departed Creech Air Force Base for Tyndall Air Force Base, Florida, flying roughly 1,700 nautical miles without manned escort or aerial refueling. Air Force Secretary Troy Meink confirmed the milestone Dec. 9 at the Spacepower Conference, noting the semi-autonomous jets completed the cross-country trip without incident to join the Emerald Flag exercise. It marks the CCA program's first large-force exercise deployment and its first extended operation in civilian airspace beyond Nevada's training ranges.",
+          "source": "Air & Space Forces Magazine",
+          "url": "https://www.airandspaceforces.com/four-ccas-flew-cross-country-unescorted-no-refueling/"
+        }
+      ]
+    },
+    "feelGood": [
+      {
+        "headline": "Convoy of Hope Cracks Forbes' Top 25 U.S. Charities List",
+        "body": "Convoy of Hope, the Springfield, Missouri-based humanitarian group, landed at No. 25 on Forbes' 2026 list of America's Top 100 Charities, marking nine consecutive years on the ranking. Since its founding in 1994, the organization has served more than 350 million people across over 130 countries, and this year alone its disaster relief teams delivered food, clean water, shelter and emergency supplies to more than 1.3 million people. Leadership credited the group's staying power to crews who remain in disaster zones long after the first response to help communities rebuild.",
+        "source": "PR Newswire / Convoy of Hope",
+        "url": "https://prnewswire.com/news-releases/convoy-of-hope-ranks-no-25-on-forbes-2026-list-of-top-100-us-charities-302963646.html"
+      },
+      {
+        "headline": "Military Aid Societies Launch Fifth Annual Holiday Relief Campaign",
+        "body": "Four military relief organizations, including the Navy-Marine Corps Relief Society, joined forces this Giving Tuesday season for their fifth annual 'Ready, Set, GIVE!' campaign, raising funds for emergency grants and no-interest loans to service members and families hit by deployments, sudden moves or financial setbacks. Retired Lt. Gen. Bob Ruark, the Society's president and CEO, said the groups exist for families who otherwise have nowhere left to turn in a crisis. The joint effort reflects a quiet but steady safety net run largely by volunteers for military households nationwide.",
+        "source": "Federal News Network",
+        "url": "https://federalnewsnetwork.com/defense-main/2026/12/military-families-are-asked-to-be-ready-for-just-about-anything-sometimes-they-need-help-from-the-rest-of-us/"
+      },
+      {
+        "headline": "Public Rallies to Send 15,000 Christmas Cards to British Veterans",
+        "body": "The charity Help for Heroes launched an appeal on Dec. 9 asking the public to write holiday messages for 15,000 Christmas cards that will be mailed to veterans across the UK this season. Charity ambassador Nick Steele, who developed PTSD after serving as a broadcaster in Iraq and later received support through the charity's mental-health program, is fronting the campaign. Organizers say the messages 'will help them feel valued and supported' during a season that can be especially hard for isolated former service members.",
+        "source": "Wisevoter",
+        "url": "https://wisevoter.com/world/uk/2026/12/09/help-for-heroes-christmas-messages-veterans"
+      }
+    ],
+    "onThisDay": [
+      {
+        "year": "1816",
+        "event": "Indiana was admitted as the 19th state of the United States."
+      },
+      {
+        "year": "1941",
+        "event": "Germany and Italy declared war on the United States, prompting a U.S. declaration of war in return."
+      },
+      {
+        "year": "1946",
+        "event": "The United Nations General Assembly established the United Nations International Children's Emergency Fund (UNICEF)."
+      },
+      {
+        "year": "1972",
+        "event": "Apollo 17 astronauts Eugene Cernan and Harrison Schmitt became the last humans to land on the Moon."
+      }
+    ]
+  },
+  "topPicks": [
+    {
+      "headline": "Suspected Foreign Hackers Breach U.S. Cyber Command Networks",
+      "teaser": "A major intrusion into Cyber Command raises urgent questions about U.S. military network security and state-sponsored espionage."
+    },
+    {
+      "headline": "Russia Unleashes Mass Strikes as Car Bomb Kills Senior Ukrainian Commander in Kyiv",
+      "teaser": "Escalating violence combines large-scale missile barrages with a targeted assassination, deepening the war's volatility."
+    },
+    {
+      "headline": "Gadi Eisenkot Sworn In as Israeli PM, Ending Netanyahu's Rule",
+      "teaser": "A historic leadership change in Israel signals potential shifts in regional policy and security strategy."
+    }
+  ]
+}
